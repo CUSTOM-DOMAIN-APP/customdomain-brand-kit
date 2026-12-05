@@ -20,7 +20,8 @@ The name rule, mark, color tokens and type behind customdomain.ai, and the rules
 CustomDomain™ is the product that lets a platform's users connect a domain they own. Its identity is a quiet,
 warm one: near-black ink on paper, stone neutrals, an oak for a mark, one green kept for status, and three
 typefaces. Everything on this page is what ships today on the brand page, the console and the hosted widget,
-not an aspiration, which is the only way a brand reference stays worth opening.
+not an aspiration, which is the only way a brand reference stays worth opening. The documentation site is the one
+recorded exception: see [The docs variant](#the-docs-variant).
 
 ## Why it exists
 
@@ -45,6 +46,7 @@ screenshot. This page is cheaper and it is right.
 - **The mark.** An oak, in two constructions: flat for lockups and favicons, grounded for app icons and BIMI.
 - **Color.** Ink on paper, stone neutrals for text and surfaces, and one green that means "live" and nothing else.
 - **Type.** Instrument Serif for headlines, Inter for interface text and the wordmark, Geist Mono for facts and values.
+- **The docs variant.** The one surface that keeps its own look, and what it keeps.
 - **Usage rules.** What not to do with the name and the mark.
 - **Asset inventory.** Where each file lives today, and why none are committed here yet.
 
@@ -130,6 +132,26 @@ committed once they are redrawn, so this repository never ships the old name.
 
 The design source also holds a green variant of the mark (`cd-mark-live.svg`, `#15803d`). It is not on the brand
 page and it contradicts the "never green" rule, so do not use it as the logo.
+
+## The docs variant
+
+The owner's ruling (2026-12-04): the documentation site, docs.customdomain.ai, keeps its own look. It is the one
+allowed variant of this kit, and no other surface may copy it. Its look is held in one hand-edited file,
+`site/src/shared/tokens.css` in the [docs](https://github.com/CUSTOM-DOMAIN-APP/docs) repository.
+
+| | Kit | Docs variant |
+|---|---|---|
+| Page background | Paper `#faf8f5` | White `#ffffff` |
+| Ink | `#1c1917` | `#0c0a09` |
+| Faces | Instrument Serif, Inter, Geist Mono | Geist and Geist Mono, no serif |
+| Wordmark | Inter SemiBold 600, all caps | Geist 600, mixed case, with the oak at 28px and a "Docs" label |
+| Radius | 14px | 2px, 3px and 4px |
+| Dark set | none defined | Page `#000000`, bands and raised surfaces `#0c0a09` |
+
+What stays the kit's, with no variation: the name rule (**CustomDomain™** in visible text), the oak mark drawn flat
+in the text color and never redrawn, and the favicon, which is the flat oak in `#1c1917` on a `#faf8f5` tile with
+16, 32 and 48 pixel sizes. Page titles, descriptions and share tags in the docs carry the name without the ™, as
+the docs' machine text rule says. A change to the docs look is a change to that file, and to this section.
 
 ## Usage rules
 

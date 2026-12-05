@@ -57,3 +57,11 @@ customdomain.ai, always lowercase. Never "Connect Domain" in prose. Code identif
 (`customdomain-js`, `@customdomain/react`) keep their own spelling.
 
 CustomDomain™ is a product of EverJust Company.
+
+## 6. The docs variant
+
+The documentation site (docs.customdomain.ai) keeps its own look by the owner's ruling of 2026-12-04, and is the one
+allowed variant of this specification. It uses white `#ffffff` pages with ink `#0c0a09`, Geist and Geist Mono with no
+serif, a Geist 600 wordmark, 2px, 3px and 4px radii, and a black dark set. The name rule, the flat oak and the favicon
+(flat oak, `#1c1917` on a `#faf8f5` tile) are not varied. The values live in `site/src/shared/tokens.css` of the docs
+repository; see the README section "The docs variant".
