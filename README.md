@@ -136,8 +136,9 @@ page and it contradicts the "never green" rule, so do not use it as the logo.
 ## The docs variant
 
 The owner's ruling (2026-12-04): the documentation site, docs.customdomain.ai, keeps its own look. It is the one
-allowed variant of this kit, and no other surface may copy it. Its look is held in one hand-edited file,
-`site/src/shared/tokens.css` in the [docs](https://github.com/CUSTOM-DOMAIN-APP/docs) repository.
+allowed variant of this kit. Its values are the shared token file of the marketing site rebuild, copied unedited into
+`site/src/shared/tokens.css` of the [docs](https://github.com/CUSTOM-DOMAIN-APP/docs) repository, where a drift check
+fails the build if the copy is edited by hand.
 
 | | Kit | Docs variant |
 |---|---|---|
@@ -151,7 +152,7 @@ allowed variant of this kit, and no other surface may copy it. Its look is held 
 What stays the kit's, with no variation: the name rule (**CustomDomain™** in visible text), the oak mark drawn flat
 in the text color and never redrawn, and the favicon, which is the flat oak in `#1c1917` on a `#faf8f5` tile with
 16, 32 and 48 pixel sizes. Page titles, descriptions and share tags in the docs carry the name without the ™, as
-the docs' machine text rule says. A change to the docs look is a change to that file, and to this section.
+the docs' machine text rule says. A change to the docs look is a change to the shared token file, then a re-sync, and a change to this section.
 
 ## Usage rules
 
