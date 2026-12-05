@@ -1,8 +1,8 @@
 # CustomDomain™ Brand Kit
 
-The name rule, mark, color tokens and type behind customdomain.ai, and the rules for using them.
+The name rule, tagline, mark, color tokens (light and dark), radius scale and type behind customdomain.ai, and the rules for using them.
 
-**Status:** Specification committed (README and IDENTITY.md) · asset files not committed yet · public
+**Status:** Specification, token files and mark files committed · public
 
 [![docs](https://img.shields.io/badge/docs-docs.customdomain.ai-1c1917?style=flat)](https://docs.customdomain.ai/docs)
 [![license](https://img.shields.io/badge/license-all%20rights%20reserved-1c1917?style=flat)](#license)
@@ -11,11 +11,11 @@ The name rule, mark, color tokens and type behind customdomain.ai, and the rules
 
 |  |  |
 |---|---|
-| **What it is** | The canonical brand reference for CustomDomain™: name, mark, color and type |
+| **What it is** | The canonical brand reference for CustomDomain™: name, tagline, mark, color, radius and type |
 | **Who it's for** | Anyone putting the CustomDomain™ name or mark on a surface, inside the company or out |
 | **Live at** | [customdomain.ai/brand](https://customdomain.ai/brand) · [github.com/CUSTOM-DOMAIN-APP](https://github.com/CUSTOM-DOMAIN-APP) |
-| **Stack** | Markdown spec · CSS custom properties · Instrument Serif, Inter, Geist Mono · SVG and PNG masters in the design source, not committed yet |
-| **Status** | Values checked against the live brand page and its tokens on 2026-09-26 |
+| **Stack** | Markdown spec · CSS custom properties and JSON tokens · SVG marks · Instrument Serif, Inter, Geist Mono |
+| **Status** | Light values checked against the live brand page on 2026-09-26; dark set, radius scale and tagline added 2026-12-04 |
 
 CustomDomain™ is the product that lets a platform's users connect a domain they own. Its identity is a quiet,
 warm one: near-black ink on paper, stone neutrals, an oak for a mark, one green kept for status, and three
@@ -42,17 +42,18 @@ screenshot. This page is cheaper and it is right.
 ## What it covers
 
 - **The name.** *CustomDomain™*: one word, capital C and D, with the ™. The generic concept stays lowercase ("a custom domain"), and `customdomain.ai` stays lowercase because it is a hostname. Never "Connect Domain".
-- **The mark.** An oak, in two constructions: flat for lockups and favicons, grounded for app icons and BIMI.
-- **Color.** Ink on paper, stone neutrals for text and surfaces, and one green that means "live" and nothing else.
+- **The tagline and one line description.** One of each, in section 6 of [IDENTITY.md](./IDENTITY.md) and in `tokens.json`, for every surface to paste.
+- **The mark.** An oak, in two constructions: flat for lockups and favicons, grounded for app icons and BIMI. Drawings are in [mark/](./mark).
+- **Color.** Ink on paper, stone neutrals for text and surfaces, and one green that means "live" and nothing else. One light set and one dark set.
+- **Radius.** One scale of four steps (6, 10, 14 and full).
 - **Type.** Instrument Serif for headlines, Inter for interface text and the wordmark, Geist Mono for facts and values.
 - **Usage rules.** What not to do with the name and the mark.
-- **Asset inventory.** Where each file lives today, and why none are committed here yet.
+- **Asset inventory.** Which files are committed here and which still live in the design source.
 
 ## Quickstart
 
-Paste the tokens. They are published at
-[customdomain.ai/brand/tokens.css](https://customdomain.ai/brand/tokens.css) and work as plain custom
-properties anywhere:
+Copy [tokens.css](./tokens.css) (or read [tokens.json](./tokens.json)). They work as plain custom properties
+anywhere. The light set is the default and the dark set applies under `.dark` or `[data-theme="dark"]`:
 
 ```css
 :root {
@@ -76,16 +77,21 @@ properties anywhere:
   --cd-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
   --cd-mono: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
   --cd-wrap: 1120px;
-  --cd-radius: 14px;
+  --cd-radius-sm: 6px;
+  --cd-radius-md: 10px;
+  --cd-radius-lg: 14px;
+  --cd-radius-full: 9999px;
+  --cd-radius: var(--cd-radius-lg);
   --cd-shadow: 0 1px 2px rgba(28,25,23,.04), 0 12px 40px -18px rgba(28,25,23,.22);
 }
 ```
 
-The same values as JSON, and the mark itself, straight from the brand page:
+The block above is the light set only; [tokens.css](./tokens.css) is the file to copy, because it also holds the
+dark set. The same values as JSON, and the mark itself, straight from this repository:
 
 ```bash
-curl -O https://customdomain.ai/brand/tokens.json
-curl -O https://customdomain.ai/brand/cd-mark-ink.svg     # the flat oak, ink, 512×512
+curl -O https://raw.githubusercontent.com/CUSTOM-DOMAIN-APP/customdomain-brand-kit/main/tokens.json
+curl -O https://raw.githubusercontent.com/CUSTOM-DOMAIN-APP/customdomain-brand-kit/main/mark/cd-mark-ink.svg   # the flat oak, ink, 512×512
 ```
 
 ## Design tokens
@@ -94,7 +100,7 @@ curl -O https://customdomain.ai/brand/cd-mark-ink.svg     # the flat oak, ink, 5
 secondary body text, Muted `#6f6862` is eyebrows and captions, and Faint `#a8a29e` is placeholders only. Pages
 sit on Paper `#faf8f5`, alternating bands on Paper 2 `#f4f1ec`, raised surfaces on Card `#ffffff`, and rules
 are Line `#e7e5e4`. Live `#15803d` is for status only, with Accent `#0f6b33` as its hover. Warn `#b91c1c` means
-failure. The full table, with roles, is section 3 of [IDENTITY.md](./IDENTITY.md).
+failure. The dark set and the full tables, with roles, are section 3 of [IDENTITY.md](./IDENTITY.md).
 
 **Type.** Three faces, all loaded from Google Fonts on the live site:
 
@@ -110,31 +116,32 @@ with rx 18, and two-stroke roots on a 512×512 artboard. The grounded constructi
 canopy language and adds a horizon stroke at y=302 and a three-root flare. The mark is `#1c1917` on paper and
 `#fafaf9` on ink.
 
-**Geometry.** Content width 1120px, radius 14px, and one soft shadow for raised surfaces (`--cd-shadow` above).
+**Geometry.** Content width 1120px, a radius scale of 6, 10, 14 and full (14px is `--cd-radius`, the large step), and one soft shadow for raised surfaces (`--cd-shadow` above).
 
 ## Asset inventory and layout
 
-The masters exist in the design source and the public set is downloadable from the brand page. None are
-committed here yet, because the wordmark and lockup files still carry the retired two-word name; they will be
-committed once they are redrawn, so this repository never ships the old name.
-
-| Asset | Where it lives today | State |
+| Asset | Where it lives | State |
 |---|---|---|
-| Oak mark, flat and grounded (SVG, PNG 128 to 1024) | Design source; public on [customdomain.ai/brand](https://customdomain.ai/brand) | Current |
-| App icon (ink and paper), favicon (SVG, PNG 16 and 32), BIMI | Design source; public on the brand page | Current |
-| Wordmarks (caps, serif), horizontal and stacked lockups, endorsement line | Design source; public on the brand page | Set the retired two-word name; being redrawn |
-| Tokens, `tokens.css` and `tokens.json` | [customdomain.ai/brand/tokens.css](https://customdomain.ai/brand/tokens.css), [tokens.json](https://customdomain.ai/brand/tokens.json) | Current; transcribed above |
-| Written spec | [IDENTITY.md](./IDENTITY.md) in this repository | Current; the copy on the brand page still has the old name rule |
-| Social covers, avatars, product shots | Design source; some public on the brand page | Not committed here |
+| Oak mark, flat and grounded, ink and paper (SVG) | [mark/](./mark): `cd-mark-*.svg`, `cd-mark-grounded-*.svg` | Committed |
+| App icon (ink and paper) and favicon (SVG) | [mark/](./mark): `cd-app-icon-*.svg`, `cd-favicon.svg` | Committed |
+| Wordmark (caps), horizontal and stacked lockups, ink and paper | [mark/](./mark): `cd-wordmark-caps-*.svg`, `cd-lockup-*.svg` | Committed, redrawn for CustomDomain™; the words are live Inter 600 text |
+| Tokens | [tokens.css](./tokens.css) and [tokens.json](./tokens.json) | Committed; `scripts/check-kit.py` fails when they differ |
+| Written spec | [IDENTITY.md](./IDENTITY.md) | Current; the copy on the brand page still has the old name rule |
+| PNG sizes, BIMI file, social covers, avatars, product shots | Design source; some public on [customdomain.ai/brand](https://customdomain.ai/brand) | Not committed here |
 | Provider wall, demo capture, console screenshots | [`.github` repo, `assets/`](https://github.com/CUSTOM-DOMAIN-APP/.github/tree/main/assets) (public) | `connect-flow-demo.gif` is 3.5 MB: copy it, never hotlink it |
 
-The design source also holds a green variant of the mark (`cd-mark-live.svg`, `#15803d`). It is not on the brand
-page and it contradicts the "never green" rule, so do not use it as the logo.
+The files in `mark/` name their colour in the file name: `ink` files are drawn in `#1c1917` for light surfaces and
+`paper` files in `#fafaf9` for dark ones. Run `python3 scripts/check-kit.py` before changing any of them: it checks
+that the token files agree, that every drawing is well formed, that no drawing sets the retired two-word name, and
+that IDENTITY.md carries the tagline and description from `tokens.json`.
+
+The design source also holds a green variant of the mark (`cd-mark-live.svg`, `#15803d`). It is not in this
+repository and it contradicts the "never green" rule, so do not use it as the logo.
 
 ## Usage rules
 
 - Write the name as **CustomDomain™** every time the product is meant: one word, capital C and D, with the ™. Never "Custom Domain", "Customdomain" or "CUSTOM DOMAIN" as the name.
-- Until the wordmark is redrawn, do not use the current wordmark, lockup or endorsement files to write the product name; they set the retired two-word name.
+- Use the wordmark and lockup files in `mark/` to write the product name. Do not use older wordmark, lockup or endorsement files from the design source or the brand page; they set the retired two-word name.
 - The oak is ink on paper or `#fafaf9` on ink. Never green, never a second color, never an outline.
 - Do not recolor, rotate, outline or add effects to the mark, and do not redraw it.
 - Green `#15803d` means live status and nothing else. It is not a brand accent for decoration.
@@ -145,10 +152,11 @@ page and it contradicts the "never green" rule, so do not use it as the logo.
 
 ## Limitations
 
-- **The wordmark carries the retired name.** Every drawn wordmark and lockup still sets "CUSTOM DOMAIN" or "Custom Domain". They are being redrawn; until then this kit publishes the name rule and the mark, not a wordmark for the new name.
-- **No assets committed yet.** The SVG and PNG masters live in the design source and on the brand page. They arrive here with the redrawn wordmark.
-- **No build script in this repository.** The script that renders the PNG sizes and the download bundle from the SVG masters lives with the design source and is not committed.
-- **The brand page lags this repository on the name.** customdomain.ai/brand and the IDENTITY.md it serves still state the two-word name rule. Until the page is updated, the rule in this repository is the current one.
+- **Wordmark text is live, not outlined.** The wordmark and lockup files set CUSTOMDOMAIN™ as SVG text in Inter 600. A surface that renders them without Inter loaded draws the system fallback face and the width shifts a little.
+- **No PNG sizes and no BIMI file here.** Those live in the design source and on the brand page.
+- **No build script for the downloads.** The only script here, `scripts/check-kit.py`, checks the kit; the script that renders PNG sizes lives with the design source.
+- **The brand page lags this repository.** customdomain.ai/brand and the IDENTITY.md it serves still state the two-word name rule and have no tagline, dark set or radius scale. Until the page is updated, this repository is the current source.
+- **The surfaces have not been moved onto the kit yet.** The console, widget, docs site and owner dashboard still carry their own radii and dark values; each moves in its own change.
 
 ## Related
 
