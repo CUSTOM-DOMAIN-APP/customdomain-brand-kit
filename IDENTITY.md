@@ -2,10 +2,11 @@
 
 The written source of record behind **https://customdomain.ai/brand**.
 
-Every value below was checked against the live brand page and its published tokens
-([tokens.css](https://customdomain.ai/brand/tokens.css), [tokens.json](https://customdomain.ai/brand/tokens.json))
-on 2026-09-26. Section 5 was rewritten that day for the CustomDomain™ name; the copy of this file served at
-customdomain.ai/brand still gives the retired two-word name until the page is updated.
+The values below live as files in this repository: [tokens.css](./tokens.css), [tokens.json](./tokens.json) and the
+drawings in [mark/](./mark). Every surface (console, widget, docs, owner dashboard, website) copies from them. The
+light colours were checked against the live brand page on 2026-09-26. The dark set, the radius scale, the tagline and
+the one line description were added on 2026-12-04. The copy of this file served at customdomain.ai/brand still gives
+the retired two-word name until the page is updated.
 
 ## 1. The mark
 
@@ -17,17 +18,26 @@ An oak. Two constructions:
 
 Color: `#1c1917` on paper, `#fafaf9` on ink. Never green.
 
+Files: `mark/cd-mark-ink.svg` and `mark/cd-mark-paper.svg` (flat), `mark/cd-mark-grounded-ink.svg` and
+`mark/cd-mark-grounded-paper.svg` (grounded), `mark/cd-app-icon-ink.svg` and `mark/cd-app-icon-paper.svg` (grounded oak
+on a rounded tile), `mark/cd-favicon.svg` (flat oak on a paper tile). The `ink` files are for light surfaces and the
+`paper` files for dark ones.
+
 ## 2. The wordmark
 
-Inter SemiBold 600, all caps, +0.18em.
+Inter SemiBold 600, all caps, +0.18em: **CUSTOMDOMAIN™**, one word, with a small raised ™ that takes no tracking.
 
-The drawn wordmark files predate the rename. The caps and serif wordmarks, the horizontal and stacked lockups,
-and the endorsement line all still set the retired two-word name (`CUSTOM DOMAIN`, or `Custom Domain` in the
-serif and endorsement files). They are being redrawn for CustomDomain™.
+Files: `mark/cd-wordmark-caps-ink.svg`, `mark/cd-wordmark-caps-paper.svg`, the horizontal lockups
+(`cd-lockup-horizontal-ink.svg`, `cd-lockup-horizontal-paper.svg`) and the stacked lockups
+(`cd-lockup-stacked-ink.svg`, `cd-lockup-stacked-paper.svg`). The words are live SVG text in Inter, not outlined
+paths, so a surface that renders them must load Inter 600 or accept the system fallback. The serif wordmark and the
+endorsement line of the earlier set are retired with the old name and have no replacement.
 
 Display type on the site is Instrument Serif Regular: a headline, not the wordmark.
 
 ## 3. Color
+
+Light set (the default):
 
 | Token | Hex | Role |
 |---|---|---|
@@ -39,9 +49,39 @@ Display type on the site is Instrument Serif Regular: a headline, not the wordma
 | Paper 2 | `#f4f1ec` | Alternating bands |
 | Card | `#ffffff` | Raised surfaces |
 | Line | `#e7e5e4` | Rules |
+| Line soft | `#efece7` | Quiet rules inside a card |
 | Live | `#15803d` | Status only |
+| Live bg | `#f0f7f1` | Fill behind a live status |
 | Accent | `#0f6b33` | Live hover |
 | Warn | `#b91c1c` | Failure |
+| Warn bg | `#fbf2f1` | Fill behind a failure |
+| Button | `#1c1917` | Button fill |
+| Button ink | `#faf8f5` | Text on a button |
+
+Dark set (one set; a surface that has a dark theme uses these and no other dark values):
+
+| Token | Hex | Role |
+|---|---|---|
+| Ink | `#fafaf9` | Body, logo on dark |
+| Ink soft | `#d6d3d1` | Secondary body |
+| Muted | `#a8a29e` | Eyebrows, captions |
+| Faint | `#78716c` | Placeholders |
+| Paper | `#0c0a09` | Default page |
+| Paper 2 | `#141210` | Alternating bands |
+| Card | `#1c1917` | Raised surfaces |
+| Line | `#292524` | Rules |
+| Line soft | `#211e1c` | Quiet rules inside a card |
+| Live | `#4ade80` | Status only |
+| Live bg | `#0f1f14` | Fill behind a live status |
+| Accent | `#86efac` | Live hover |
+| Warn | `#f87171` | Failure |
+| Warn bg | `#2a1210` | Fill behind a failure |
+| Button | `#fafaf9` | Button fill |
+| Button ink | `#1c1917` | Text on a button |
+
+Contrast on the dark Paper: Ink 18.9:1, Ink soft 13.3:1, Muted 7.8:1, Live 11.3:1, Warn 7.1:1, and Faint 4.1:1
+(placeholders only). Live and Warn on their own fills are 6.3:1 or better. The dark Paper, Card, Line and Muted
+values are the ones the console's dark theme already uses.
 
 ## 4. Type
 
@@ -57,3 +97,30 @@ customdomain.ai, always lowercase. Never "Connect Domain" in prose. Code identif
 (`customdomain-js`, `@customdomain/react`) keep their own spelling.
 
 CustomDomain™ is a product of EverJust Company.
+
+## 6. Tagline and one line description
+
+One of each. Every surface that shows either one pastes these exact strings (they are also the `tagline` and
+`description` fields of [tokens.json](./tokens.json), which a script can read).
+
+**Tagline:** Custom domains, without the friction.
+
+**One line description:** Custom-domain onboarding for SaaS: automatic DNS, automatic SSL, and an edge that serves the traffic.
+
+The tagline uses the generic term on purpose, so it carries no ™. The description is for page meta tags, package
+metadata, the OpenAPI summary, READMEs and the organization profile. A headline on a page (the hero, a page title)
+is copy, not the tagline, and may differ.
+
+## 7. Radius
+
+One scale, four steps. `--cd-radius` stays as the name of the large step (14px), which is what the brand page has
+always published.
+
+| Token | Value | Use |
+|---|---|---|
+| Small | 6px | Badges, chips, small toggles |
+| Medium | 10px | Inputs, buttons, menu items |
+| Large | 14px | Cards, dialogs, sheets, popovers |
+| Full | 9999px | Avatars, status dots, pills |
+
+Surfaces map their own radii onto these four; none keeps a fifth value.
