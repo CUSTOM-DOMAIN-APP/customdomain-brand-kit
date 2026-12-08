@@ -1,0 +1,51 @@
+/* CustomDomain™ design tokens. Source of record: tokens.json in this repository; scripts/check-kit.py fails when the
+   two differ. Light values are the default; the dark set applies under .dark or [data-theme="dark"]. */
+:root {
+  --cd-ink: #1c1917;
+  --cd-ink-soft: #44403c;
+  --cd-muted: #6f6862;
+  --cd-faint: #a8a29e;
+  --cd-paper: #faf8f5;
+  --cd-paper-2: #f4f1ec;
+  --cd-card: #ffffff;
+  --cd-line: #e7e5e4;
+  --cd-line-soft: #efece7;
+  --cd-live: #15803d;
+  --cd-live-bg: #f0f7f1;
+  --cd-accent: #0f6b33;
+  --cd-warn: #b91c1c;
+  --cd-warn-bg: #fbf2f1;
+  --cd-btn: #1c1917;
+  --cd-btn-ink: #faf8f5;
+  --cd-serif: "Instrument Serif", Georgia, "Times New Roman", serif;
+  --cd-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --cd-mono: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --cd-wrap: 1120px;
+  --cd-radius-sm: 6px;
+  --cd-radius-md: 10px;
+  --cd-radius-lg: 14px;
+  --cd-radius-full: 9999px;
+  --cd-radius: var(--cd-radius-lg);
+  --cd-shadow: 0 1px 2px rgba(28,25,23,.04), 0 12px 40px -18px rgba(28,25,23,.22);
+}
+
+.dark,
+[data-theme="dark"] {
+  --cd-ink: #fafaf9;
+  --cd-ink-soft: #d6d3d1;
+  --cd-muted: #a8a29e;
+  --cd-faint: #78716c;
+  --cd-paper: #0c0a09;
+  --cd-paper-2: #141210;
+  --cd-card: #1c1917;
+  --cd-line: #292524;
+  --cd-line-soft: #211e1c;
+  --cd-live: #4ade80;
+  --cd-live-bg: #0f1f14;
+  --cd-accent: #86efac;
+  --cd-warn: #f87171;
+  --cd-warn-bg: #2a1210;
+  --cd-btn: #fafaf9;
+  --cd-btn-ink: #1c1917;
+  --cd-shadow: 0 1px 2px rgba(0,0,0,.4), 0 12px 40px -18px rgba(0,0,0,.7);
+}
