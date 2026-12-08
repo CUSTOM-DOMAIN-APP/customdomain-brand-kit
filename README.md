@@ -1,13 +1,12 @@
-# CustomDomain™ Brand Kit
-
-The name rule, tagline, mark, color tokens (light and dark), radius scale and type behind customdomain.ai, and the rules for using them.
-
-**Status:** Specification, token files and mark files committed · public
-
-[![docs](https://img.shields.io/badge/docs-docs.customdomain.ai-1c1917?style=flat)](https://docs.customdomain.ai/docs)
-[![license](https://img.shields.io/badge/license-all%20rights%20reserved-1c1917?style=flat)](#license)
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/media/customdomain-mark-dark.png"><img src=".github/media/customdomain-mark.png" alt="CustomDomain™" width="56"></picture></p>
+<h1 align="center">CustomDomain™ Brand Kit</h1>
+<p align="center"><b>The name rule, tagline, mark, color tokens (light and dark), radius scale and type behind customdomain.ai, and the rules for using them.</b></p>
+<p align="center"><a href="https://docs.customdomain.ai/docs"><img src="https://img.shields.io/badge/docs-docs.customdomain.ai-1c1917?style=flat" alt="docs"></a> <a href="#license"><img src="https://img.shields.io/badge/license-all%20rights%20reserved-1c1917?style=flat" alt="license"></a></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/media/widget-flow-dark.png"><img src=".github/media/widget-flow-light.png" alt="The CustomDomain™ widget: your user types their domain, signs in at their provider, and it goes live" width="860"></picture></p>
 
 [Website](https://customdomain.ai) · [Docs](https://docs.customdomain.ai/docs) · [Console](https://app.customdomain.ai) · [Brand page](https://customdomain.ai/brand) · [IDENTITY.md](./IDENTITY.md)
+
+**Status:** Specification, token files and mark files committed · public
 
 |  |  |
 |---|---|
