@@ -122,3 +122,10 @@ always published.
 | Full | 9999px | Avatars, status dots, pills |
 
 Surfaces map their own radii onto these four; none keeps a fifth value.
+
+## 8. The docs variant
+
+The documentation site (docs.customdomain.ai) keeps its own look and is the one allowed variant of this
+specification. It uses white `#ffffff` pages with ink `#0c0a09`, Geist and Geist Mono with no serif, a Geist 600
+wordmark, 2px, 3px and 4px radii, and a black dark set. The name rule, the flat oak and the favicon (flat oak,
+`#1c1917` on a `#faf8f5` tile) are not varied. See the README section "The docs variant" for the values side by side.
