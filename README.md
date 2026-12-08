@@ -45,7 +45,7 @@ screenshot. This page is cheaper and it is right.
 - **The mark.** An oak, in two constructions: flat for lockups and favicons, grounded for app icons and BIMI. Drawings are in [mark/](./mark).
 - **Color.** Ink on paper, stone neutrals for text and surfaces, and one green that means "live" and nothing else. One light set and one dark set.
 - **Radius.** One scale of four steps (6, 10, 14 and full).
-- **Type.** Instrument Serif for headlines, Inter for interface text and the wordmark, Geist Mono for facts and values.
+- **Type.** Instrument Serif for headlines, Inter for interface text, Geist Mono for facts and values.
 - **Usage rules.** What not to do with the name and the mark.
 - **Asset inventory.** Which files are committed here and which still live in the design source.
 
@@ -108,7 +108,7 @@ failure. The dark set and the full tables, with roles, are section 3 of [IDENTIT
 | Headlines only | Instrument Serif Regular | `"Instrument Serif", Georgia, "Times New Roman", serif` |
 | Interface and body | Inter | `"Inter", system-ui, -apple-system, "Segoe UI", sans-serif` |
 | Facts, hex values, domains, records | Geist Mono | `"Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace` |
-| Wordmark | Inter SemiBold 600, all caps, +0.18em tracking | |
+| Wordmark on the site | Instrument Serif Regular, the name written CustomDomain™ | |
 
 **The mark.** An oak. The flat construction (lockups, favicon) is a six-circle canopy, a rounded trunk 36×150
 with rx 18, and two-stroke roots on a 512×512 artboard. The grounded construction (app icon, BIMI) keeps the
@@ -123,7 +123,7 @@ canopy language and adds a horizon stroke at y=302 and a three-root flare. The m
 |---|---|---|
 | Oak mark, flat and grounded, ink and paper (SVG) | [mark/](./mark): `cd-mark-*.svg`, `cd-mark-grounded-*.svg` | Committed |
 | App icon (ink and paper) and favicon (SVG) | [mark/](./mark): `cd-app-icon-*.svg`, `cd-favicon.svg` | Committed |
-| Wordmark (caps), horizontal and stacked lockups, ink and paper | [mark/](./mark): `cd-wordmark-caps-*.svg`, `cd-lockup-*.svg` | Committed, redrawn for CustomDomain™; the words are live Inter 600 text |
+| Wordmark and lockup drawings | Not in this kit | A capital letter wordmark is waiting on an owner ruling; its drawings are on the branch `revamp/brand-kit-caps-wordmark-drawings` |
 | Tokens | [tokens.css](./tokens.css) and [tokens.json](./tokens.json) | Committed; `scripts/check-kit.py` fails when they differ |
 | Written spec | [IDENTITY.md](./IDENTITY.md) | Current; the copy on the brand page still has the old name rule |
 | PNG sizes, BIMI file, social covers, avatars, product shots | Design source; some public on [customdomain.ai/brand](https://customdomain.ai/brand) | Not committed here |
@@ -140,18 +140,18 @@ repository and it contradicts the "never green" rule, so do not use it as the lo
 ## Usage rules
 
 - Write the name as **CustomDomain™** every time the product is meant: one word, capital C and D, with the ™. Never "Custom Domain", "Customdomain" or "CUSTOM DOMAIN" as the name.
-- Use the wordmark and lockup files in `mark/` to write the product name. Do not use older wordmark, lockup or endorsement files from the design source or the brand page; they set the retired two-word name.
+- Do not use older wordmark, lockup or endorsement files from the design source or the brand page; they set the retired two-word name.
 - The oak is ink on paper or `#fafaf9` on ink. Never green, never a second color, never an outline.
 - Do not recolor, rotate, outline or add effects to the mark, and do not redraw it.
 - Green `#15803d` means live status and nothing else. It is not a brand accent for decoration.
-- Instrument Serif is for headlines. It is not the wordmark and not body text.
+- Instrument Serif is for headlines and the wordmark. It is not body text.
 - The brand page files may be used for accurate reference to CustomDomain™. Do not redraw them, and do not imply a partnership that has not been announced.
 - Shields.io badges across this organization use ink `1c1917` in the flat style, which is also the brand ink.
 - Product names in this family are written on their own terms: **CustomDomain™**, **Custom Agents**, **CustomPortal**, **JustMail**.
 
 ## Limitations
 
-- **Wordmark text is live, not outlined.** The wordmark and lockup files set CUSTOMDOMAIN™ as SVG text in Inter 600. A surface that renders them without Inter loaded draws the system fallback face and the width shifts a little.
+- **No wordmark or lockup drawing yet.** The capital letter wordmark and its lockups are held back until the owner rules on them; the name is written CustomDomain™ in running text.
 - **No PNG sizes and no BIMI file here.** Those live in the design source and on the brand page.
 - **No build script for the downloads.** The only script here, `scripts/check-kit.py`, checks the kit; the script that renders PNG sizes lives with the design source.
 - **The brand page lags this repository.** customdomain.ai/brand and the IDENTITY.md it serves still state the two-word name rule and have no tagline, dark set or radius scale. Until the page is updated, this repository is the current source.
