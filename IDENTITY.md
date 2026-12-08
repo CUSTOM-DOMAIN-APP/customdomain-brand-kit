@@ -3,7 +3,7 @@
 The written source of record behind **https://customdomain.ai/brand**.
 
 The values below live as files in this repository: [tokens.css](./tokens.css), [tokens.json](./tokens.json) and the
-drawings in [mark/](./mark). Every surface (console, widget, docs, owner dashboard, website) copies from them. The
+drawings in [mark/](./mark). Every surface (console, widget, docs, website) copies from them. The
 light colours were checked against the live brand page on 2026-09-26. The dark set, the radius scale, the tagline and
 the one line description were added on 2026-12-04. The copy of this file served at customdomain.ai/brand still gives
 the retired two-word name until the page is updated.
