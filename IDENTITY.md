@@ -28,10 +28,8 @@ on a rounded tile), `mark/cd-favicon.svg` (flat oak on a paper tile). The `ink` 
 The name is written **CustomDomain™**: one word, capital C and D, with a small raised ™. On customdomain.ai the
 wordmark is the name set in Instrument Serif Regular, as the console header and the brand page show it.
 
-A wordmark set in capitals has been proposed (Inter SemiBold 600, wide tracking) but is not adopted. Its drawings, and
-the lockups built on it, are kept on the branch `revamp/brand-kit-caps-wordmark-drawings` (tag
-`archive/pr5-caps-wordmark-b9aa86c`) until the owner rules on it. Until then this kit ships no wordmark or lockup
-drawing. The serif wordmark and endorsement files of the earlier set stay retired with the old two-word name.
+The wordmark is the name set in Instrument Serif Regular. This kit ships no wordmark or lockup drawings. Older
+serif wordmark and endorsement files set the retired two-word name and are not part of this kit.
 
 Display type on the site is Instrument Serif Regular: the same face the wordmark uses on the site.
 

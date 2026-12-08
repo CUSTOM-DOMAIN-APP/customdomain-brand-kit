@@ -123,7 +123,7 @@ canopy language and adds a horizon stroke at y=302 and a three-root flare. The m
 |---|---|---|
 | Oak mark, flat and grounded, ink and paper (SVG) | [mark/](./mark): `cd-mark-*.svg`, `cd-mark-grounded-*.svg` | Committed |
 | App icon (ink and paper) and favicon (SVG) | [mark/](./mark): `cd-app-icon-*.svg`, `cd-favicon.svg` | Committed |
-| Wordmark and lockup drawings | Not in this kit | A capital letter wordmark is waiting on an owner ruling; its drawings are on the branch `revamp/brand-kit-caps-wordmark-drawings` |
+| Wordmark and lockup drawings | Not in this kit | Not included |
 | Tokens | [tokens.css](./tokens.css) and [tokens.json](./tokens.json) | Committed; `scripts/check-kit.py` fails when they differ |
 | Written spec | [IDENTITY.md](./IDENTITY.md) | Current; the copy on the brand page still has the old name rule |
 | PNG sizes, BIMI file, social covers, avatars, product shots | Design source; some public on [customdomain.ai/brand](https://customdomain.ai/brand) | Not committed here |
@@ -151,11 +151,10 @@ repository and it contradicts the "never green" rule, so do not use it as the lo
 
 ## Limitations
 
-- **No wordmark or lockup drawing yet.** The capital letter wordmark and its lockups are held back until the owner rules on them; the name is written CustomDomain™ in running text.
+- **No wordmark or lockup drawings.** None are included; the name is written CustomDomain™ in running text.
 - **No PNG sizes and no BIMI file here.** Those live in the design source and on the brand page.
 - **No build script for the downloads.** The only script here, `scripts/check-kit.py`, checks the kit; the script that renders PNG sizes lives with the design source.
 - **The brand page lags this repository.** customdomain.ai/brand and the IDENTITY.md it serves still state the two-word name rule and have no tagline, dark set or radius scale. Until the page is updated, this repository is the current source.
-- **The surfaces have not been moved onto the kit yet.** The console, widget, docs site and owner dashboard still carry their own radii and dark values; each moves in its own change.
 
 ## Related
 
